@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://muscatacademy.brandrium.kr/sitemap.xml
+
+#DaumWebMasterTool:1da9c8dd77dca1baa1db7c786e49db8d4032b6860e7991448d7aba1a2f05d5b3:ubzIveTGtsxhBV8rQHuYmA==
